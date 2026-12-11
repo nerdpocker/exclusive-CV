@@ -218,7 +218,7 @@ const pages=[
  <div class="id"><div class="pic">${AVATAR}</div><div class="hand">“Hi ${DATA.to}, there’s something important I’d like to tell you.”</div></div>
  <dl><dt>Name</dt><dd>${DATA.from}</dd><dt>Applying as</dt><dd>${DATA.role}</dd><dt>Based in</dt><dd>${DATA.city}</dd><dt>Addressed to</dt><dd>${DATA.to}</dd></dl>
  <p>${DATA.summary}</p>`,
-`<h2>Experience</h2>`+DATA.jobs.map(j=>`<div class="job"><b>${j[0]}</b><span>${j[1]}</span><p>${j[2]}</p></div>`).join("")+
+`<h2>Experience</h2>`+DATA.jobs.map(j=>`<div class="job"><b>${j[0]}</b><p>${j[2]}</p></div>`).join("")+
  `<p class="typ" style="font-size:13px"><b>Education:</b> ${DATA.edu}</p>`,
 `<h2>What I Can Offer</h2>`+DATA.skills.map(s=>`<div class="sk">${s[0]}<div class="bar"><i style="--w:${s[1]}%"></i></div></div>`).join("")+`<p class="hand">${DATA.skillNote}</p>`,
 `<h2>Why I’m Serious</h2><ul>${DATA.why.map(w=>`<li>${w}</li>`).join("")}</ul>
